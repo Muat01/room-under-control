@@ -1,0 +1,17 @@
+channel,method,days,arrivals,detected,median_delay_min,alarms_empty,alarms_first_2h_after_leaving,hours_empty,pct_minutes_signalling_empty,delays
+co2,textbook,train,4,1,2.0,11,1,96.4,78.1,2 - - -
+co2,textbook,test,9,0,,9,0,134.7,97.3,- - - - - - - - -
+co2,residual,train,4,4,14.0,5,0,96.4,1.0,8 15 13 26
+co2,residual,test,9,4,13.5,27,6,134.7,21.2,12 15 - - 16 8 - - -
+co2,rise,train,4,4,10.5,0,0,95.0,0.0,12 11 10 7
+co2,rise,test,9,7,9.0,11,7,132.3,4.7,9 11 - 7 22 9 7 9 -
+humidity,textbook,train,4,0,,4,0,96.4,99.3,- - - -
+humidity,textbook,test,9,0,,8,0,134.7,98.8,- - - - - - - - -
+humidity,residual,train,4,4,8.0,31,5,96.4,1.1,7 9 3 25
+humidity,residual,test,9,7,3.0,34,9,134.7,13.1,14 3 - 42 1 - 1 3 0
+humidity,rise,train,4,4,13.5,0,0,95.7,0.0,11 16 6 30
+humidity,rise,test,9,8,6.0,15,5,133.4,1.3,7 23 15 2 3 - 5 8 4
+temperature,textbook,train,4,0,,5,0,96.4,94.7,- - - -
+temperature,textbook,test,9,0,,9,0,134.7,96.8,- - - - - - - - -
+temperature,residual,train,4,2,33.0,58,5,96.4,5.6,- 32 34 -
+temperature,residual,test,9,5,6.0,82,17,134.7,4.2,- - 26 0 - - 6 6 8

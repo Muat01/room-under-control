@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Room Under Control</title><meta name="description" content="Statistical process control for a real room: which alarm would you trust?">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B100E'/%3E%3Cpath d='M4 20h7l3-9 4 13 3-8h7' stroke='%2322C98A' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>/*FONTS*/
+/*STYLE*/</style></head><body><div class="wrap">
+<header><b>Room Under Control</b><div><select id="lang" aria-label="Language"><option value="en">English</option><option value="ar">العربية</option><option value="id">Bahasa Indonesia</option></select><button class="ghost" id="theme" aria-label="Light or dark theme">◐</button></div></header>
+<main><h1 data-t="title"></h1><p class="lead" data-t="lead"></p>
+<div class="scene" id="scene"></div>
+<div class="bar" id="player"><button class="pri" id="play"></button><select id="day" aria-label="Day"></select><input type="range" id="pos" min="0" max="1439" aria-label="Time of day"><span class="num" id="clk" style="font-size:22px;font-weight:700"></span></div>
+<div class="live" id="buttons" hidden></div>
+<section style="border:0"><div class="two"><div class="guard loud"><h3 data-t="tb"></h3><p data-t="tbS"></p><div class="num big" id="tbN"></div><small id="tbT"></small></div><div class="guard calm"><h3 data-t="us"></h3><p data-t="usS"></p><div class="num big" id="usN"></div><small id="usT"></small></div></div></section>
+<section><h2 data-t="plot"></h2><p class="sub" id="plotS"></p><div class="tabs" id="tabs"></div><div class="plot" id="plot"></div><div class="legend" id="leg"></div></section>
+<section id="own"><h2 data-t="own"></h2><p class="sub" data-t="ownS"></p><pre>git clone https://github.com/Muat01/room-under-control.git
+cd room-under-control
+pip install -r requirements.txt
+python server.py</pre></section></main>
+<footer><p data-t="src"></p><p><a href="https://doi.org/10.1016/j.enbuild.2015.11.071">Candanedo &amp; Feldheim (2016)</a> · <a href="https://github.com/Muat01/room-under-control">github.com/Muat01/room-under-control</a></p></footer></div>
+<div id="tip" hidden></div>
+<script>/*DATA*/
+/*DETECT*/
+/*APP*/</script></body></html>

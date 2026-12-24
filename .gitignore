@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+esp32/config.py
+data/my_room/
+demo_room/
